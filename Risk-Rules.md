@@ -1,4 +1,5 @@
-Welcome to the Risk wiki!
+Risk Rules
+
 The Armies
 There are six complete sets of armies, each containing 3 types:
 
