@@ -1,5 +1,10 @@
 Risk Rules
 
+The game board is a map of 6 continents divided into 42 territories.
+
+Each continent is a different color and exist of 4 to 12 territories.
+
+The numbers along the bottom (southern) edge of the board indicate the number of armies you will receive for a set of cards you trade in.
 The Armies
 There are six complete sets of armies, each containing 3 types:
 
